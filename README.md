@@ -1,5 +1,5 @@
 
-# tsf-tutcode ver. 0.9.6
+# tsf-tutcode ver. 0.9.7
 
 Windowsで動作する漢字直接入力用のIMEです。
 
@@ -55,6 +55,7 @@ tsftutcode-X.Y.Z.exe を実行してください。 (X, Y, Z はバージョン�
 * 共通
 
     * %SystemRoot%\IME\IMTSFTUTCODE
+    * %ProgramData%\Microsoft\Windows\Start Menu\Programs\tsf-tutcode
 
 
 ### アンインストール
@@ -1116,7 +1117,7 @@ tsf-tutcodeは未実装機能が多いため。
 
 ### 開発環境
 
-Visual Studio Community 2022 17.14.38
+Visual Studio Community 2022 17.14.45
 
 * Desktop development with C++
 
@@ -1126,9 +1127,9 @@ Visual Studio Community 2022 17.14.38
     * SDKs, libraries, and frameworks
         * C++ ATL for latest v143 build tools (x86 & x64)
 
-Inno Setup 7.1.0
+Inno Setup 7.1.1
 
-pandoc 3.10.2
+pandoc 3.14
 
 ### ビルド手順
 
