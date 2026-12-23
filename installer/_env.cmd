@@ -1,5 +1,5 @@
 
-set VERSION=0.9.6
+set VERSION=0.9.7
 
 set OUTDIR=build
 

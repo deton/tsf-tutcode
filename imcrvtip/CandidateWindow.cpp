@@ -16,6 +16,11 @@ BOOL CCandidateWindow::_Create(HWND hwndParent, CCandidateWindow *pCandidateWind
 	_depth = depth;
 	_dwUIElementId = dwUIElementId;
 
+	if (depth > 0)
+	{
+		_SetLayout(TRUE);
+	}
+
 	if (_hwndParent != nullptr)
 	{
 		_hwnd = CreateWindowExW(WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOACTIVATE,
@@ -326,7 +331,7 @@ void CCandidateWindow::_BeginUIElement()
 		if (_hwnd != nullptr)
 		{
 			SetWindowPos(_hwnd, HWND_TOPMOST, 0, 0, 0, 0,
-				SWP_NOACTIVATE | SWP_NOSIZE | SWP_NOMOVE | SWP_SHOWWINDOW);
+				SWP_NOACTIVATE | SWP_NOSIZE | SWP_NOMOVE | (_layout ? SWP_SHOWWINDOW : SWP_HIDEWINDOW));
 
 			if (_mode == wm_register)
 			{
@@ -529,7 +534,7 @@ void CCandidateWindow::_End()
 	if (_hwnd != nullptr)
 	{
 		SetWindowPos(_hwnd, HWND_TOPMOST, 0, 0, 0, 0,
-			SWP_NOACTIVATE | SWP_NOSIZE | SWP_NOMOVE | SWP_SHOWWINDOW);
+			SWP_NOACTIVATE | SWP_NOSIZE | SWP_NOMOVE | (_layout ? SWP_SHOWWINDOW : SWP_HIDEWINDOW));
 	}
 	if (_pHelpWindow != nullptr)
 	{
@@ -570,6 +575,11 @@ void CCandidateWindow::_UpdateComp()
 	_InitList();
 	_Update();
 	_UpdateUIElement();
+}
+
+void CCandidateWindow::_SetLayout(BOOL layout)
+{
+	_layout = layout;
 }
 
 void CCandidateWindow::_InitList()

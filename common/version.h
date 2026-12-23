@@ -7,10 +7,10 @@
 #define TEXTSERVICE_DESC	TEXTSERVICE_NAME L"_DEBUG"
 #endif
 #define TEXTSERVICE_DIR		L"IMTSFTUTCODE"
-#define TEXTSERVICE_VER		L"0.9.6"
+#define TEXTSERVICE_VER		L"0.9.7"
 
 //for resource
 #define RC_AUTHOR			"KIHARA Hideto"
 #define RC_PRODUCT			"tsf-tutcode"
-#define RC_VERSION			"0.9.6"
-#define RC_VERSION_D		0,9,6,0
+#define RC_VERSION			"0.9.7"
+#define RC_VERSION_D		0,9,7,0
